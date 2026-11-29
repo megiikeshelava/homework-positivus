@@ -1,0 +1,39 @@
+@use '../abstracts' as *;
+
+.hero {
+  padding-block: $space-8;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: $space-8;
+  }
+
+  &__content {
+    display: grid;
+    justify-items: start;
+    gap: $space-5;
+  }
+
+  &__title {
+    max-width: 12ch;
+  }
+
+  &__description {
+    max-width: 48ch;
+  }
+
+  &__media img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@include respond-to($breakpoint-tablet) {
+  .hero {
+    &__inner {
+      grid-template-columns: 1fr;
+    }
+  }
+}

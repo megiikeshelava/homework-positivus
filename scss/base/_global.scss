@@ -1,0 +1,21 @@
+@use '../abstracts' as *;
+
+body {
+  color: $color-ink;
+  background: $color-paper;
+  font-family: $font-body;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  @include container;
+}
+
+.section {
+  padding-block: $space-9;
+}

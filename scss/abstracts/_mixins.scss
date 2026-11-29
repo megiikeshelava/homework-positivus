@@ -1,0 +1,17 @@
+@use 'tokens' as *;
+
+@mixin respond-to($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}
+
+@mixin container {
+  width: min(100% - (2 * $container-gutter), $container-width);
+  margin-inline: auto;
+}
+
+@mixin focus-ring {
+  outline: 3px solid $color-accent;
+  outline-offset: 3px;
+}

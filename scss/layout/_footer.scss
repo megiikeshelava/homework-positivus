@@ -1,0 +1,12 @@
+@use '../abstracts' as *;
+
+.site-footer {
+  padding-block: $space-8;
+  color: $color-paper;
+  background: $color-ink;
+
+  &__inner {
+    display: grid;
+    gap: $space-5;
+  }
+}

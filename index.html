@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Positivus landing page practice project." />
+  <title>Positivus — Team SCSS Project</title>
+  <link rel="stylesheet" href="./scss/main.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="#" aria-label="Positivus home">Positivus</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#about">About us</a></li>
+          <li><a class="site-nav__link" href="#services">Services</a></li>
+          <li><a class="site-nav__link" href="#use-cases">Use cases</a></li>
+          <li><a class="site-nav__link" href="#team">Team</a></li>
+        </ul>
+      </nav>
+      <a class="button button--outline site-header__cta" href="#contact">Request a quote</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Student-owned sections go here. Keep section IDs stable for navigation. -->
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">Your placeholder headline goes here</h1>
+          <p class="hero__description">Replace this starter content with the exact text from the Figma design.</p>
+          <a class="button button--primary" href="#contact">Book a consultation</a>
+        </div>
+        <div class="hero__media">
+          <!-- Replace with the correct Figma asset. -->
+          <img src="/assets/images/hero-placeholder.svg" alt="" />
+        </div>
+      </div>
+    </section>
+
+
+    <section class="client-logos" aria-label="Our clients">
+      <div class="container client-logos__inner">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 125 38" fill="none">
+          <path
+            d="M77.4 28.4C69.6 34.1 58.3 37.2 48.6 37.2C35 37.2 22.8 32.2 13.6 23.8C12.9 23.2 13.5 22.3 14.4 22.8C24.4 28.6 36.8 32.1 49.6 32.1C58.2 32.1 67.7 30.3 76.4 26.6C77.7 26 78.8 27.4 77.4 28.4Z"
+            fill="#191A23" />
+          <path
+            d="M80.7 24.7C79.7 23.4 74.1 24.1 71.6 24.4C70.8 24.5 70.7 23.8 71.4 23.3C75.9 20.1 83.2 21 84.1 22.1C85 23.2 83.9 30.5 79.7 34C79 34.6 78.4 34.3 78.7 33.5C79.7 31.1 81.7 26 80.7 24.7Z"
+            fill="#191A23" />
+          <text x="8" y="21" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="24" fill="#191A23"
+            letter-spacing="-0.5">amazon</text>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 34" fill="none">
+          <text x="6" y="24" font-family="&#39;Brush Script MT&#39;, &#39;Segoe Script&#39;, cursive" font-size="28"
+            font-weight="bold" fill="#191A23">dribbble</text>
+        </svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 36" fill="none">
+          <text x="4" y="25" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="22"
+            fill="#191A23">HubSp</text>
+          <circle cx="82" cy="18" r="5" stroke="#191A23" stroke-width="2.5" />
+          <circle cx="82" cy="7" r="2.2" fill="#191A23" />
+          <line x1="82" y1="9" x2="82" y2="13" stroke="#191A23" stroke-width="2" />
+          <circle cx="92" cy="13" r="2.2" fill="#191A23" />
+          <line x1="86.5" y1="15.5" x2="90" y2="14" stroke="#191A23" stroke-width="2" />
+          <circle cx="91" cy="25" r="2.5" fill="#191A23" />
+          <line x1="86" y1="21" x2="89" y2="23.5" stroke="#191A23" stroke-width="2" />
+          <text x="96" y="25" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="22"
+            fill="#191A23">t</text>
+        </svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 125 36" fill="none">
+          <rect x="6" y="5" width="24" height="26" rx="3" stroke="#191A23" stroke-width="2.5" fill="white" />
+          <text x="12" y="24" font-family="Georgia, serif" font-weight="bold" font-size="17" fill="#191A23">N</text>
+          <text x="38" y="24" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="21"
+            fill="#191A23">Notion</text>
+        </svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 125 36" fill="none">
+          <text x="6" y="25" font-family="Impact, &#39;Arial Narrow&#39;, sans-serif" font-size="24"
+            letter-spacing="1.5" fill="#191A23">NETFLIX</text>
+        </svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 36" fill="none">
+          <text x="6" y="24" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="24"
+            letter-spacing="1" fill="#191A23">zoom</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title">Services</h2>
+          <p class="section-heading__description">At our digital marketing agency, we offer a range of services to help
+            businesses grow and succeed online. These services include:</p>
+        </div>
+        <div class="services__grid">
+          <div class="first-card">
+            <div class="left-side">
+              <p class="first-p">Search engine</p>
+              <p class="second-p">optimization</p>
+              <a href="#" class="seo-card__link">
+                <span class="seo-card__icon">↗</span>
+                <span>Learn more</span>
+              </a>
+            </div>
+            <div class="seo-card__media">
+              <img src="./assets/images/card.png" alt="">
+            </div>
+          </div>
+
+
+          <div class="accent-card">
+            <div class="left-side">
+              <p class="first-p">Search engine</p>
+              <p class="second-p">optimization</p>
+              <a href="#" class="seo-card__link">
+                <span class="seo-card__icon">↗</span>
+                <span>Learn more</span>
+              </a>
+            </div>
+            <div class="seo-card__media">
+              <img src="./assets/images/card.png" alt="">
+            </div>
+          </div>
+
+
+          <div class="service-card-dark">
+            <div class="left-side">
+              <p class="first-p">Search engine</p>
+              <p class="second-p">optimization</p>
+              <a href="#" class="seo-card__link">
+                <span class="seo-card__icon">↗</span>
+                <span class="learn-more">Learn more</span>
+              </a>
+            </div>
+            <div class="seo-card__media">
+              <img src="./assets/images/card.png" alt="">
+            </div>
+          </div>
+
+          <div class="first-card">
+            <div class="left-side">
+              <p class="first-p">Search engine</p>
+              <p class="second-p">optimization</p>
+              <a href="#" class="seo-card__link">
+                <span class="seo-card__icon">↗</span>
+                <span>Learn more</span>
+              </a>
+            </div>
+            <div class="seo-card__media">
+              <img src="./assets/images/card.png" alt="">
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-banner__inner">
+        <!-- CTA banner content -->
+      </div>
+    </section>
+
+    <section class="case-studies section" id="use-cases">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title">Case studies</h2>
+          <p class="section-heading__description">Replace with the Figma copy.</p>
+        </div>
+        <div class="case-studies__grid">
+          <!-- Case studies -->
+        </div>
+      </div>
+    </section>
+
+    <section class="process section">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title">Our working process</h2>
+          <p class="section-heading__description">Replace with the Figma copy.</p>
+        </div>
+        <div class="process__list">
+          <!-- Process items -->
+        </div>
+      </div>
+    </section>
+
+    <section class="team section" id="team">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title">Team</h2>
+          <p class="section-heading__description">Replace with the Figma copy.</p>
+        </div>
+        <div class="team__grid">
+          <!-- Team cards -->
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title">Testimonials</h2>
+          <p class="section-heading__description">Replace with the Figma copy.</p>
+        </div>
+        <div class="testimonials__content">
+          <!-- Testimonial panel -->
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title">Contact us</h2>
+          <p class="section-heading__description">Replace with the Figma copy.</p>
+        </div>
+        <div class="contact__inner">
+          <!-- Contact form and artwork -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <!-- Footer content -->
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+@use '../abstracts' as *;
+
+.site-header {
+  padding-block: $space-5;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-5;
+  }
+
+  &__logo {
+    font-size: 1.75rem;
+    font-weight: 700;
+  }
+}
+
+.site-nav {
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: $space-6;
+  }
+
+  &__link:focus-visible {
+    @include focus-ring;
+  }
+}
+
+@include respond-to($breakpoint-tablet) {
+  .site-nav {
+    display: none; // Replace with the mobile navigation pattern from Figma.
+  }
+}

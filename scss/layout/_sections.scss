@@ -1,0 +1,131 @@
+@use '../abstracts' as *;
+
+// Section owners should implement their own component styles in dedicated
+// partials and add @forward entries to this file or the relevant index file.
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: $space-5;
+  margin-bottom: $space-7;
+
+  &__title {
+    flex: 0 0 auto;
+    padding: 4px 8px;
+    border-radius: 8px;
+    background: $color-accent;
+  }
+
+  &__description {
+    max-width: 55ch;
+  }
+}
+
+section.client-logos {
+  .client-logos__inner {
+    svg {
+      width: 200px;
+      height: 200px;
+    }
+  }
+}
+
+@include respond-to($breakpoint-mobile) {
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .section {
+    padding-block: $space-7;
+  }
+}
+
+
+section.services {
+  .services__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(auto, 450px));
+    justify-content: center;
+    gap: 50px;
+    margin-top: 200px;
+
+    .first-card,
+    .accent-card,
+    .service-card-dark {
+      display: flex;
+      gap: 50px;
+      padding: 40px;
+      max-width: 450px;
+      border-radius: 20px;
+      background-color: $color-muted;
+      border: 1px solid black;
+      box-shadow: 3px 5px 0px black;
+
+      p.first-p {
+        font-size: 20px;
+        max-width: 150px;
+        font-weight: 600;
+        background-color: $color-accent;
+      }
+
+      p.second-p {
+        font-size: 20px;
+        max-width: 120px;
+        font-weight: 600;
+        background-color: $color-accent;
+        margin-bottom: 30px;
+      }
+
+      a {
+        span.seo-card__icon {
+          background-color: black;
+          color: $color-accent;
+          border-radius: 50%;
+          padding: 6px 8px;
+          font-size: 20px;
+          margin-right: 5px;
+        }
+      }
+    }
+
+    .accent-card {
+      background-color: $color-accent;
+
+      p.first-p {
+        background-color: #ffff;
+        border-radius: 5px;
+      }
+
+      p.second-p {
+        background-color: #ffff;
+        border-radius: 5px;
+      }
+    }
+
+    .service-card-dark {
+      background-color: black;
+
+      p.first-p {
+        background-color: #ffff;
+        border-radius: 5px;
+      }
+
+      p.second-p {
+        background-color: #ffff;
+        border-radius: 5px;
+      }
+
+      a.seo-card__link {
+        span.seo-card__icon {
+          background-color: #ffff;
+          color: black;
+        }
+
+        span.learn-more {
+          color: #ffff;
+        }
+      }
+    }
+  }
+
+}

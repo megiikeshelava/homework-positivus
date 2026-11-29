@@ -1,0 +1,27 @@
+@use '../abstracts' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 28px;
+  border: 1px solid $color-ink;
+  border-radius: $radius-pill;
+  font-weight: 500;
+  transition: background-color 160ms ease, color 160ms ease;
+
+  &:focus-visible {
+    @include focus-ring;
+  }
+
+  &--primary {
+    color: $color-paper;
+    background: $color-ink;
+  }
+
+  &--outline {
+    color: $color-ink;
+    background: transparent;
+  }
+}
